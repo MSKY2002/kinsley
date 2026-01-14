@@ -819,7 +819,7 @@ const HeroBanner = () => {
           </p>
 
           {/* Booking Form */}
-          <div className="bg-white/50 backdrop-blur-sm rounded-2xl shadow-2xl p-8 max-w-6xl mx-auto">
+          <div className="bg-white/80 backdrop-blur-sm rounded-2xl shadow-2xl p-8 max-w-6xl mx-auto">
             <div className="mb-8">
               <h2 className="text-3xl font-bold text-gray-800">Find Your Perfect Room</h2>
               <p className="text-gray-600 mt-2">Search and book available rooms in seconds</p>
